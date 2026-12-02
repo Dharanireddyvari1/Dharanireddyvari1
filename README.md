@@ -104,9 +104,6 @@ logic, proxy rotation, and logging.
   End-to-end scraper + entity-resolution pipeline across USPTO, Google Patents, and Free Patents
   Online; PDF/OCR extraction; LLM-assisted structured extraction; Airflow + GitHub Actions
   automation.
-- **AI / ML Engineer** — AbbVie *(Aug 2025–Jan 2026)*
-  PySpark pipelines for clinical document data; LLM-based extraction from regulatory documents;
-  containerized deployment on AWS.
 - **Software Engineer, Data Engineering** — Dentsu Global Services *(Dec 2022–Jul 2024)*
   Owned scraper infrastructure across 13+ global sources; 300K+ records/week; Jenkins + GitHub
   Actions automation at ≥95% reliability.
