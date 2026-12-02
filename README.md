@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="mailto:dharanireddyvari1@gmail.com">📧 Email</a> ·
-  <a href="https://www.linkedin.com/in/dharani-r-56218a419/">💼 LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/dharani-reddyvari-56218a419/">💼 LinkedIn</a> ·
   <a href="https://dharanireddyvari.vercel.app/">🌐 Portfolio</a> ·
 </p>
 
